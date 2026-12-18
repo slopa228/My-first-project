@@ -1,0 +1,6 @@
+{
+  "name": "Морской Полигон",
+  "description": "Открытый морской симулятор-песочница с реалистичной гидродинамикой волн, разными кораблями, погодой и физическими объектами.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
